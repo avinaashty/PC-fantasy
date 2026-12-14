@@ -145,6 +145,10 @@
   "11:t6": {
    "count": 1,
    "reason": "late"
+  },
+  "13:t2": {
+   "count": 1,
+   "reason": "late"
   }
  },
  "buyoutCollected": {
